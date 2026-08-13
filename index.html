@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BET JDB</title>
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* Global Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background: radial-gradient(circle at top, #1a2a3a 0%, #0a1118 70%);
+            color: #ffffff;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: flex-start;
+            padding: 30px 12px;
+        }
+
+        .container {
+            max-width: 650px;
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        /* Profile Header Section */
+        .profile-card {
+            width: 100%;
+            background: radial-gradient(circle at center, #1b2838, #0e1722);
+            border-radius: 20px;
+            padding: 30px 15px;
+            text-align: center;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+            margin-bottom: 25px;
+            border: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        .profile-title {
+            font-size: 32px;
+            font-weight: 800;
+            color: #f39c12;
+            letter-spacing: 1px;
+            margin-bottom: 6px;
+        }
+
+        .profile-sub {
+            font-size: 15px;
+            color: #bdc3c7;
+            margin-bottom: 15px;
+        }
+
+        .badge-btn {
+            display: inline-block;
+            padding: 6px 22px;
+            border: 1px solid #f1c40f;
+            border-radius: 20px;
+            color: #f1c40f;
+            font-size: 13px;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        /* Main Content Box */
+        .content-card {
+            width: 100%;
+            background: rgba(16, 26, 38, 0.85);
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            padding: 30px 20px;
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            box-shadow: 0 15px 35px rgba(0,0,0,0.6);
+            text-align: center;
+        }
+
+        .section-heading {
+            color: #f39c12;
+            font-size: 20px;
+            font-weight: bold;
+            margin-bottom: 20px;
+        }
+
+        .btn-group {
+            display: flex;
+            gap: 15px;
+            justify-content: center;
+            margin-bottom: 25px;
+            flex-wrap: wrap;
+        }
+
+        .btn-link {
+            flex: 1;
+            min-width: 200px;
+            background: #25231c;
+            border: 1px solid #f39c12;
+            color: #f39c12;
+            padding: 14px 20px;
+            border-radius: 25px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 16px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            transition: all 0.3s ease;
+        }
+
+        .btn-link:hover {
+            background: #f39c12;
+            color: #000;
+        }
+
+        .instruction-text {
+            font-size: 15px;
+            color: #ffffff;
+            line-height: 1.6;
+            margin-bottom: 20px;
+            font-weight: 500;
+        }
+
+        /* Social Buttons */
+        .social-btn {
+            flex: 1;
+            min-width: 160px;
+            padding: 12px 20px;
+            border-radius: 8px;
+            text-decoration: none;
+            color: #fff;
+            font-weight: bold;
+            font-size: 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            border: none;
+            cursor: pointer;
+        }
+
+        .btn-facebook { background: #1877f2; }
+        .btn-whatsapp { background: #25d366; }
+
+        /* Features Section */
+        .red-features-section {
+            margin-top: 35px;
+            padding-top: 25px;
+            border-top: 1px dashed rgba(255, 255, 255, 0.15);
+            text-align: left;
+        }
+
+        .red-title {
+            color: #ff4d4d;
+            font-size: 22px;
+            font-weight: 800;
+            margin-bottom: 15px;
+            text-align: center;
+        }
+
+        .features-list { list-style: none; padding: 0; }
+        .features-list li {
+            padding-left: 25px;
+            margin-bottom: 12px;
+            font-size: 15px;
+            color: #ff6b6b;
+            font-weight: 600;
+            position: relative;
+        }
+        .features-list li::before { content: "✔"; position: absolute; left: 0; color: #ff4d4d; }
+
+        /* Alert Box */
+        .alert-box {
+            margin-top: 25px;
+            background: rgba(231, 76, 60, 0.15);
+            border: 1px solid #e74c3c;
+            border-radius: 12px;
+            padding: 16px;
+            text-align: left;
+            font-size: 14px;
+            color: #f1f2f6;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        
+        <div class="profile-card">
+            <div class="profile-title">BET JDB</div>
+            <div class="profile-sub">বাংলাদেশের ১ নাম্বার সাইট</div>
+            <a href="#" class="badge-btn">বেটিং সাইট</a>
+        </div>
+
+        <div class="content-card">
+            
+            <div class="section-heading">BET JDB সাইটে ঢুকার লিঙ্ক</div>
+            
+            <div class="btn-group">
+                <a href="https://betjdb.site/af/EJD97fs6/join" class="btn-link">Link 1</a>
+                <a href="https://betjdb.site/af/EJD97fs6/join" class="btn-link">Link 2 (Login)</a>
+            </div>
+
+            <div class="instruction-text">
+                সাইটে যে কোনো সমস্যার জন্য অথবা নতুন একাউন্ট খুলতে<br>
+                নিচে দেওয়া ফেসবুকে বা WhatsApp-এ ক্লিক করুন
+            </div>
+
+            <div class="btn-group">
+                <!-- সঠিক ফেসবুক লিংক এবং বানান -->
+                <a href="https://www.facebook.com/profile.php?id=61591959841687" class="social-btn btn-facebook">
+                    <i class="fa-brands fa-facebook-f"></i> ফেসবুক
+                </a>
+                <!-- সঠিক হোয়াটসঅ্যাপ লিংক -->
+                <a href="https://wa.me/18733062506" class="social-btn btn-whatsapp">
+                    <i class="fa-brands fa-whatsapp"></i> WhatsApp
+                </a>
+            </div>
+
+            <div class="red-features-section">
+                <div class="red-title">আমাদের সাইটের সুবিধা</div>
+                <ul class="features-list">
+                    <li>আমাদের সাইটে সর্বনিম্ন ডিপোজিট ১০০ টাকা থেকে শুরু আর সর্বোচ্চ যতো খুশি ডিপোজিট করতে পারবেন।</li>
+                    <li>উইথড্র সর্বনিম্ন ৩০০ টাকা থেকে শুরু। সর্বোচ্চ যতো খুশি উইথড্র করতে পারবেন।</li>
+                    <li>ডিপোজিট উইথড্র খুব দ্রুত হয়।</li>
+                    <li>যে কোনো সমস্যার সমাধান খুব দ্রুত হয়।</li>
+                </ul>
+            </div>
+
+            <div class="alert-box">
+                <strong>সতর্কতা:</strong> একাউন্ট খুলার পর অবশ্যই একাউন্ট ভেরিফাই করে নিবেন (নাম্বার, জিমেইল, জন্মদিন)। যদি ভেরিফাই করতে না পারেন অবশ্যই নিচে দেওয়া লাইভ সাপোর্টে যোগাযোগ করবেন।
+            </div>
+
+        </div>
+
+        <footer>
+            © 2026 BET JDB Bangladesh. All rights reserved.
+        </footer>
+
+    </div>
+
+</body>
+</html>
